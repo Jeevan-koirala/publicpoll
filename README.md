@@ -1,0 +1,3 @@
+This is a public poll project where you can create a poll and share it with your friends it might look like its simple but doing it using typescript javascript react tailwindcss was way  harder for me 
+but i wanted to do something challenging for me a bit harder program so i did this...
+you guys can create the poll simply by adding questions and options by using the given demo link and it counts the votes live also and you can share the webaddress link to someone so they can also vote in the poll
